@@ -1,0 +1,63 @@
+# GitHub Pages Configuration
+title: "Sheng-Hsuan, Peng - Smart Manufacturing Engineer"
+description: "Professional CV and Portfolio - Smart Manufacturing, AI, and Software Engineering"
+author: "Sheng-Hsuan, Peng"
+email: "tmpss91369@gmail.com"
+
+# GitHub Pages settings
+baseurl: ""
+url: "https://[your-username].github.io"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO settings
+lang: en_US
+locale: en_US
+
+# Social media
+social:
+  linkedin: "shenghsuan"
+  telegram: "shenghsuan"
+  
+# Exclude files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+# Include files
+include:
+  - _pages
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /:collection/:name/
+
+# Default layouts
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
